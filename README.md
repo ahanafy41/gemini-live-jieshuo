@@ -1,6 +1,6 @@
-# Gemini Live for Jieshuo
+# Gemini Live for Jieshuo (Commentary Screen Reader / CSR)
 
-إضافة محادثة صوتية ومرئية مباشرة مع Gemini لقارئ الشاشة **Jieshuo** على أندرويد، بواجهة مختصرة لتقليل السحبات.
+إضافة محادثة صوتية ومرئية مباشرة بالكاميرا والميكروفون مع Gemini Live لقارئ الشاشة **Jieshuo (جيشو / CSR)** للمكفوفين وضعاف البصر على أندرويد، بواجهة مختصرة لتقليل السحبات.
 
 - تطوير: **أحمد حنفي**
 - فكرة: **فريد محمد**
@@ -24,7 +24,7 @@
 
 ## التثبيت
 
-1. حمّل ملف [Gemini Live.xpk](releases/Gemini%20Live.xpk) من مجلد `releases/`.
+1. حمّل ملف الإضافة مباشرة: [تنزيل Gemini Live.xpk](https://github.com/ahanafy41/gemini-live-jieshuo/releases/download/v1.0.0/Gemini.Live.xpk) (أو من [صفحة الإصدارات](https://github.com/ahanafy41/gemini-live-jieshuo/releases)).
 2. افتح الملف باستخدام قارئ الشاشة **Jieshuo** لتثبيت الإضافة تلقائياً، أو انسخ ملف `main.lua` داخل مجلد أدوات Jieshuo.
 3. امنح الإضافة صلاحية الميكروفون والكاميرا عند أول استخدام.
 
@@ -43,3 +43,20 @@
 - يرفض التطبيق شهادات SSL غير الموثوقة عبر `handler.cancel()`.
 - تُرمّز النصوص عبر `org.json.JSONObject.quote()` قبل تمريرها من Lua إلى JavaScript لمنع حقن الكود.
 - يتم تعطيل حفظ بيانات النماذج وكاش الـ WebView، وإيقاف الكاميرا والميكروفون وتدمير المحرك داخل `onDestroy()`.
+
+---
+
+## English Overview
+
+**Gemini Live for Jieshuo (Commentary Screen Reader / CSR)** is an Android screen reader plugin for blind and visually impaired users. It provides real-time voice conversation and live camera vision powered by Google Gemini Live API, built with a compact layout to minimize swipe gestures.
+
+### Features
+- Real-time voice chat via microphone and live camera streaming (front/rear camera switching and Android flashlight toggle).
+- Model switching in settings: `Gemini Live 1` (default), `Gemini 4 Live`, and experimental full-duplex `Gemini Live Duplex 1`.
+- Local multi-key Gemini API management (`MODE_PRIVATE` `SharedPreferences`), 16 voice options (default: `Fola`), custom instructions, and optional Tavily web search.
+- Screen-reader-first navigation: step-by-step swipeable help screen, deduplicated headings, and hidden technical logs by default.
+
+### Quick Install
+1. Download [Gemini.Live.xpk](https://github.com/ahanafy41/gemini-live-jieshuo/releases/download/v1.0.0/Gemini.Live.xpk) directly, or copy `main.lua` into your Jieshuo tools folder.
+2. Open the `.xpk` file with Jieshuo to install automatically, then grant microphone and camera permissions on first launch.
+3. Open **Settings → Manage API Keys**, save your Gemini API key, and start streaming.
